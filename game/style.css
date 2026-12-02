@@ -1,0 +1,25 @@
+/* Sunny Patch v7 — page chrome around the game canvas. */
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: #2e4a2f;
+  font-family: "Trebuchet MS", Verdana, sans-serif;
+  display: flex;
+  justify-content: center;
+}
+main { padding: 12px; }
+canvas {
+  display: block;
+  width: 1280px;
+  height: 720px;
+  max-width: 96vw;
+  border-radius: 10px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.45);
+  cursor: pointer;
+}
+.help {
+  color: #dcedc8;
+  font-size: 13px;
+  text-align: center;
+  margin: 10px 0 0;
+}
